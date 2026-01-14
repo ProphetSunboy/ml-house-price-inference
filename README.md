@@ -63,24 +63,27 @@ The container was validated on Windows 11 due to WSL2 compatibility requirements
 
 ```bash
 docker build -t ml-api .
+```
 
-Run container
-
+### Run container
+```bash
 docker run -p 8000:8000 ml-api
+```
 
-Open in browser:
-
+### Open in browser:
+```bash
 http://localhost:8000/docs
 
+```
 
-Key Engineering Decisions
+## Key Engineering Decisions
 
-    Used scikit-learn Pipelines to ensure consistency and avoid preprocessing mismatches between training and inference.
+- Used scikit-learn Pipelines to ensure consistency and avoid preprocessing mismatches between training and inference.
 
-    Explicitly validated input schema in the API using Pydantic to prevent errors caused by malformed data.
+- Explicitly validated input schema in the API using Pydantic to prevent errors caused by malformed data.
 
-    Implemented data drift detection using Evidently instead of solely relying on model metrics, ensuring long-term model stability.
+- Implemented data drift detection using Evidently instead of solely relying on model metrics, ensuring long-term model stability.
 
-    Fixed dependency versions in requirements.txt to guarantee environment reproducibility.
+- Fixed dependency versions in requirements.txt to guarantee environment reproducibility.
 
-    Containerized inference service using Docker for scalable and reproducible deployment.
+- Containerized inference service using Docker for scalable and reproducible deployment.

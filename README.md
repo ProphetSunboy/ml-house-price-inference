@@ -24,6 +24,7 @@ The system consists of the following components:
 
 ## Project Structure
 
+```bash
 ml_project/
 ├── data/ # Training and inference datasets
 ├── models/ # Trained model artifacts (e.g., model.pkl)
@@ -33,6 +34,7 @@ ml_project/
 ├── requirements.txt # Python dependencies
 ├── Dockerfile # Docker configuration to containerize the service
 └── README.md # Project documentation
+```
 
 
 ## Model & Data
